@@ -1,16 +1,17 @@
-# Backend – AI CampusMate
+# AI CampusMate – Backend
 
 This folder contains the backend development of AI CampusMate.
 
-## Purpose
-To manage server-side operations, application logic, and communication between the frontend and database.
+## Technologies
+- Python
+- FastAPI
+- SQLAlchemy
+- PostgreSQL
 
-## Planned Components
-- User Authentication
-- Student Data Management
-- API Development
-- Academic Activity Management
-- AI Assistant Integration
-
-## Status
-🚧 Under Development
+## Responsibilities
+- User authentication
+- Student data management
+- Academic activity management
+- API development
+- Database integration
+- AI feature integration
